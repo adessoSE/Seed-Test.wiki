@@ -24,20 +24,31 @@ Then install all necessary node modules once in the backend and in the frontend 
 npm install
 ```
 
-For the frontend server, remember to change the link to the backend server in the api-service.ts file.
+Create an `.env` file in the backend folder with following variables:
+```
+DATABASE_URI= uri for the database connection
+REPORT_DELETION_TIME= minutes after which the generated reports are deleted (e.g. 5 for 5 minutes)
+TESTACCOUNT_NAME= name of the github test account (not needed for you if you do not use a test account)
+TESTACCOUNT_TOKEN= github token of the test account (not needed for you if you do not use a test account)
+PORT= port of the server
+Unassigned_AVATAR_URL=https://cdn.pixabay.com/photo/2016/08/08/09/17/avatar-1577909_960_720.png  image of the user for unassigned issues
+```
+
+Create an `.env` file in the frontend folder with following variables:
+```
+API_SERVER=http://localhost:8080/api
+```
+
 To run the frontend server switch to the frontend folder and use this command:
 ```
 cd frontend
-ng serve
+npm start
 ```
 To run the backend server switch to the backend folder and use this command:
 ```
 cd backend
 npm start
 ```
-
-Change the environment variables for the backend in the `.env` file.
-Change the environment variables for the frontend in the `constants.ts` file
 
 ## Database
 Seed-Test uses a MongoDB. You can either create your own locally or in the cloud.
@@ -50,7 +61,7 @@ Then you can set up the database through this command:
 ```
 npm run database
 ```
-This command creates the collections 'Stories' and 'stepDefinitions' and inserts the current stepDefinitions into the collection.
+This command creates the collections 'Stories' and 'stepTypes' and inserts the current stepTypes into the collection.
 The Stories collection can stay empty. It will be automatically filled while accessing the web-app.
 
 ### License
