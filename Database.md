@@ -1,6 +1,23 @@
 ## Local Installation
 If you choose to use a local Mongo database please follow the instructions from this [website](https://www.quackit.com/mongodb/tutorial/mongodb_installation.cfm) until you created your database. 
 **It is important that you name your database Seed**
+Download MongoDB from this [website](https://www.mongodb.com/try/download/community)
+Install it.
+Also Install MongoDB Compass
+Open MongoDB Compass and connect to the database:
+```
+mongodb://localhost:27017/
+```
+
+Create a new Database called Seed
+insert this link also to the .env file in the backend in the DATABASE_URI variable.
+
+Then follow the installation tutorial by running this command:
+```
+npm run database
+```
+
+Then the database should be set up.
 
 ## Cloud Database
 For a database in the cloud use this [website](https://cloud.mongodb.com).
