@@ -31,12 +31,17 @@ REPORT_DELETION_TIME= minutes after which the generated reports are deleted (e.g
 TESTACCOUNT_NAME= name of the github test account (not needed for you if you do not use a test account)
 TESTACCOUNT_TOKEN= github token of the test account (not needed for you if you do not use a test account)
 PORT= port of the server
-Unassigned_AVATAR_URL=https://cdn.pixabay.com/photo/2016/08/08/09/17/avatar-1577909_960_720.png  image of the user for unassigned issues
+SESSION_SECRET= secret for the send cookies (can be any arbitrary word)
+JIRA_SECRET= secret for Jira requests (can also be any arbitrary word)
+FRONTEND_URL= http://localhost:4200 
+GITHUB_CLIENT_SECRET= client secret for your Github OAuth App
+GITHUB_CLIENT_ID= client id for your Github OAuth App
 ```
 
 Create an `.env` file in the frontend folder with following variables:
 ```
 API_SERVER=http://localhost:8080/api
+GITHUB_CLIENT_ID= client id for your Github OAuth App
 ```
 
 To run the frontend server switch to the frontend folder and use this command:
@@ -66,7 +71,7 @@ The Stories collection can stay empty. It will be automatically filled while acc
 
 ### License
 
-Copyright (c) 2018 Adesso AG Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+Copyright (c) 2020 Adesso SE Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
