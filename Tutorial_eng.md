@@ -31,11 +31,11 @@ Seed-Test lets you create Stories for your iwn tickets / issues. Therefore you h
 Then create and assign a label named "story" to your issues, that you want to write tests for. This marks them for Seed-Test.
 In Jira this process is analogous, here the label "Seed-Test" must be set.
 
-![Imgur](https://i.imgur.com/puyTZXu.png =750x)
+![Imgur](https://i.imgur.com/puyTZXu.png)
 
-![Imgur](https://i.imgur.com/IdJRFaU.png =750x)
+![Imgur](https://i.imgur.com/IdJRFaU.png)
 
-![Imgur](https://i.imgur.com/yFplqSs.png =750x)
+![Imgur](https://i.imgur.com/yFplqSs.png)
 
 Creating/Editing/Deleting scenarios
 ==========================================
