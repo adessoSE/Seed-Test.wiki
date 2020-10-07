@@ -1,37 +1,34 @@
-
 Loginvorgang
 ============
+Um sich bei Seed-Test anzumelden benötigen Sie entweder einen Seed-Test Account, oder Sie können sich mit ihrem Github Account anmelden.
 
-Die benötigten Daten für den Loginvorgang bestehen aus zwei Komponenten – Ihrem
-GitHub-Namen und dem dazugehörigen GitHub-Account-Token.
+![Imgur](https://imgur.com/tQ0NLTZ.png)
 
-Falls Sie noch keine Token erstellt haben, können Sie diesen in Ihrem
-GitHub-Profil unter Settings-> Developer Settings-> Personal access tokens->
-Generate new token erstellen. Dort werden Sie aufgefordert die Berechtigungen
-festzulegen, die der Token erteilen kann. Zur Verwendung der CucumberApp
-benötigt der Key jedoch keine dieser Berechtigungen.
+Um einen Seed-Test Account anzulegen, klicken Sie auf "Register here".
 
-![Imgur](https://i.imgur.com/LX0sKUY.png)
-
-Nachdem Sie Ihren Benutzernamen und Ihren Token eingegeben haben, können Sie
-sich in der CucumberApp einloggen.
-
-![Imgur](https://i.imgur.com/T49hjD2.png)
-
-Auswahl der Repository
+Auswahl des Repositorys/Projekts
 ======================
 
-Sobald Sie sich erfolgreich angemeldet haben, können Sie Ihre zu verwendende
-Repository aus der erscheinenden Liste auswählen.
+Sobald Sie sich erfolgreich angemeldet haben, können Sie Ihr zu verwendendes
+Repository/Projekt aus der erscheinenden Liste auswählen.
 
-![Imgur](https://i.imgur.com/7FLiF2V.png)
+![Imgur](https://imgur.com/CFgAD3L.png)
+
+Accountmanagement
+=====================
+
+Über das Accountmanagement können sie auch im Nachhinein ihren Seed-Test Account mit einem Github oder Jira Account verbinden. Somit können sie auch die dort erstellten Projekte einsehen und benutzen.
+Alternativ können sie auch ein Custom Repository anlegen, hier benötigen Sie keinen Github oder Jira Account.
+
+![Imgur](https://imgur.com/z4RgqCE.png)
 
 Erstellen einer Story
 =====================
 
-Bevor Sie mit der CucumberApp arbeiten können, müssen Sie ein Issue in Ihrem
+Bevor Sie mit Seed-Test arbeiten können, müssen Sie ein Issue in Ihrem
 Repository erstellen und diesem das Label „story“ zuteilen, welches Sie – falls
-nicht bereits erstellt – zuvor erstellen müssen.
+nicht bereits erstellt – zuvor erstellen müssen. 
+In Jira ist dieser Vorgang analog, hier muss das Label "Seed-Test" gesetzt sein.
 
 ![Imgur](https://i.imgur.com/puyTZXu.png)
 
@@ -42,19 +39,11 @@ nicht bereits erstellt – zuvor erstellen müssen.
 Erstellen/Bearbeiten/Löschen von Szenarios
 ==========================================
 
-Sobald Sie Ihre Issues vollständig konfiguriert haben, können Sie in der
-CumberApp für diese Szenarios erstellen. Hierfür können Sie links für jede Story
-eine Liste an Szenarios ausklappen. Falls noch kein Szenario existiert, können
-Sie mit dem „+“-Button ein neues Szenario erstellen. Nachdem Sie ein Szenario
-erstellt haben, können Sie dies aus der Liste, welche direkt unter dem zuvor
-erwähnten Button erscheint, auswählen. Bevor Sie dieses Szenario bearbeiten
-können müssen Sie jedoch den Bearbeitungsmodus aktivieren, wofür Sie den „Lock“-
-bzw. „Unlock“-Button klicken müssen.
+Sobald Sie Ihre Issues vollständig konfiguriert haben, können mehrere Szenarien in Seed-Test erstellt werden.
+Hierfür können Sie in der Seitenleiste für jede Story eine Liste an Szenarios ausklappen. 
+Falls noch kein Szenario existiert, können Sie mit dem „+“-Button in der Szenarioansicht ein neues Szenario erstellen. 
 
-![Imgur](https://i.imgur.com/bEDLQqj.png)
-
-Nachdem Sie den Bearbeitungsmodus aktiviert haben, können Sie das Szenario
-löschen, den Titel des Szenarios bearbeiten („Pen“-Button neben dem
+Sie können den Titel des Szenarios bearbeiten („Pen“-Button neben dem
 Szenarionamen), den Background des Szenarios festlegen (-\> Erklärung in Kapitel
 „Advanced“) und die Given/When/Then-Elemente ausfüllen bzw. bearbeiten. Für
 jedes der Given/When/Then-Elemente haben Sie unterschiedliche Möglichkeiten
@@ -92,25 +81,24 @@ Auflistung und einzelne Beispiele zu deren Auswahlmöglichkeiten:
     -  Beispiele: “So I will be navigated to the website: XY”, “So I can see
         the text XY in the textbox: XY”
 
-![Imgur](https://i.imgur.com/FuNOyP3.png)
+![Imgur](https://imgur.com/ugK2K3M.png)
 
-Sobald Sie alle Elemente erstellt und korrekt ausgefüllt haben, können Sie mit dem zuvor erwähnten „Lock“- bzw. „Unlock“-Button den Bearbeitungsmodus wieder verlassen und damit ihr Änderungen speichern.
+Sobald Sie alle Elemente erstellt und korrekt ausgefüllt haben, können Sie die Änderungen Speichern, indem Sie auf das Disketten Icon klicken.
 
 Durchführen von Test und Abspeichern der Testdaten
 ==================================================
 
-Da Sie nun ein Test-Szenario konfiguriert haben, können Sie dieses nun ausführen. Dazu können Sie den „Run Tests“-Button, welcher sich direkt unter
-dem „Example“-Feld befindet, verwenden. Sobald Sie diesen drücken, werden Tests mit Ihren zuvor festgelegten Vorgaben (given/when/then) durchgeführt. Sind alle Testsschritte beendet, werden Ihnen die Ergebnisse in einer Übersicht dargestellt.
+Da Sie nun ein Test-Szenario konfiguriert haben, können Sie dieses nun ausführen. Dazu können Sie den „Run Scenario“-Button für das Ausführen dieses Ausgewählten Szenarios drücken. Sobald Sie diesen drücken, werden Tests mit Ihren zuvor festgelegten Vorgaben (given/when/then) durchgeführt. Sind alle Testsschritte beendet, werden Ihnen die Ergebnisse in einer Übersicht dargestellt.
 
-![Imgur](https://i.imgur.com/OfSVNlY.png)
+![Imgur](https://imgur.com/8UB44rB.png)
 
 Außerdem haben Sie die Möglichkeit sämtliche Metadata durchzulesen und sich
 unter „Features“ alle auftretenden Fehler zusammen mit deren Fehlermeldungen
 durchzulesen.
 
-![Imgur](https://i.imgur.com/EEUrxF9.png)
+![Imgur](https://imgur.com/XCoO2oy.png)
 
-Neben dem „Run Tests“-Button wurden nun zwei weitere Buttons freigeschaltet, der
+Neben dem „Run Scenario“-Button wurden nun zwei weitere Buttons freigeschaltet, der
 „Pfeil“-Button, welchen Sie verwenden können, um das Testergebnis-Feld
 einzuklappen und auch wieder auszuklappen, und der „Download“-Button, über
 welchen Sie Ihre Testergebnisse herunterladen können.
@@ -138,7 +126,7 @@ verwenden können.
 
     -  Beispiel:
 
-       ![Imgur](https://i.imgur.com/gw7NJli.png)
+       ![Imgur](https://imgur.com/r7lawbp.png)
 
 -  Examples:
 
@@ -153,7 +141,7 @@ verwenden können.
 
     -  Beispiel:
 
-       ![Imgur](https://i.imgur.com/rNBiRIx.png)
+       ![Imgur](https://imgur.com/zhhz0Z8.png)
 
 Nützliche Links
 ===============
