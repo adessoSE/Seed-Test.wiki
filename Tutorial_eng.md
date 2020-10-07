@@ -8,7 +8,7 @@ To log in to Seed-Test you either need a Seed-Test account or you can log in wit
 
 After entering your username and token you can log in to the Seed-Test-App.
 
-![Imgur](https://i.imgur.com/T49hjD2.png)
+![Imgur](https://imgur.com/CFgAD3L.png)
 
 Selecting your repository
 ======================
