@@ -1,10 +1,12 @@
 Loginvorgang
 ============
-Um sich bei Seed-Test anzumelden benötigen Sie entweder einen Seed-Test Account, oder Sie können sich mit ihrem Github Account anmelden.
+Um sich bei Seed-Test anzumelden benötigen Sie entweder einen Seed-Test Account, oder Sie können sich mit ihrem Github Account anmelden. 
 
-![Imgur](https://imgur.com/tQ0NLTZ.png)
+
+[[images/Login.png]]
 
 Um einen Seed-Test Account anzulegen, klicken Sie auf "Register here".
+Als Alternative können Sie unter "Try Our Demo" ebenfalls eine Demoversion ohne Anmeldung nutzen.
 
 Auswahl des Repositorys/Projekts
 ======================
@@ -12,15 +14,19 @@ Auswahl des Repositorys/Projekts
 Sobald Sie sich erfolgreich angemeldet haben, können Sie Ihr zu verwendendes
 Repository/Projekt aus der erscheinenden Liste auswählen.
 
-![Imgur](https://imgur.com/CFgAD3L.png)
+[[images/Login_Project.png]]
+
+Sie können ebenfalls jederzeit die Projektauswahl auf der oberen linken Leiste nochmals unter „Projects“ ändern.
+
+[[images/Projects.png]]
 
 Accountmanagement
 =====================
 
 Über das Accountmanagement können sie auch im Nachhinein ihren Seed-Test Account mit einem Github oder Jira Account verbinden. Somit können sie auch die dort erstellten Projekte einsehen und benutzen.
-Alternativ können sie auch ein Custom Repository anlegen, hier benötigen Sie keinen Github oder Jira Account.
+Alternativ können sie auch ein Custom Project anlegen, hier benötigen Sie keinen Github oder Jira Account. Sie haben ebenfalls die Möglichkeit ihren Seed-Test Account wieder zu löschen.
 
-![Imgur](https://imgur.com/z4RgqCE.png)
+[[images/Accountmanagement.png]]
 
 Erstellen einer Story
 =====================
@@ -50,14 +56,17 @@ jedes der Given/When/Then-Elemente haben Sie unterschiedliche Möglichkeiten
 diese zu konfigurieren. Diese Möglichkeiten können Sie aufrufen und einfügen,
 indem sie auf den „+“-Button an der rechten Seite des jeweiligen Elementes
 drücken. Sobald Sie darauf klicken öffnet sich ein kleines Fenster unter dem
-Button, in welchem Sie verschiedene Auswahlmöglichkeiten haben.
+Button, in welchem Sie verschiedene Auswahlmöglichkeiten haben. Zudem können Sie auf der Actionbar
+die einzelnen Schritte manuell oder im Ganzen selektieren und diese in die Zwischenablage kopieren, 
+deaktivieren oder als einen Block speichern (-\> Erklärung in Kapitel „Advanced“).
+
 
 Im Folgenden finden Sie Erklärungen zu den einzelnen Elementen, außerdem eine
 Auflistung und einzelne Beispiele zu deren Auswahlmöglichkeiten:
 
 -  Given:
 
-    -  Bezeichnet eine Annahme / Vorraussetzung
+    -  Bezeichnet eine Annahme / Voraussetzung
 
     -  Möglichkeiten: Role/Website
 
@@ -81,7 +90,7 @@ Auflistung und einzelne Beispiele zu deren Auswahlmöglichkeiten:
     -  Beispiele: “So I will be navigated to the website: XY”, “So I can see
         the text XY in the textbox: XY”
 
-![Imgur](https://imgur.com/ugK2K3M.png)
+[[images/Scenario.png]]
 
 Sobald Sie alle Elemente erstellt und korrekt ausgefüllt haben, können Sie die Änderungen Speichern, indem Sie auf das Disketten Icon klicken.
 
@@ -90,13 +99,13 @@ Durchführen von Test und Abspeichern der Testdaten
 
 Da Sie nun ein Test-Szenario konfiguriert haben, können Sie dieses nun ausführen. Dazu können Sie den „Run Scenario“-Button für das Ausführen dieses Ausgewählten Szenarios drücken. Sobald Sie diesen drücken, werden Tests mit Ihren zuvor festgelegten Vorgaben (given/when/then) durchgeführt. Sind alle Testsschritte beendet, werden Ihnen die Ergebnisse in einer Übersicht dargestellt.
 
-![Imgur](https://imgur.com/8UB44rB.png)
+[[images/Seed-Test Report.png]]
 
-Außerdem haben Sie die Möglichkeit sämtliche Metadata durchzulesen und sich
+Außerdem haben Sie die Möglichkeit sämtliche Metadata und Screenshots anzusehen und sich
 unter „Features“ alle auftretenden Fehler zusammen mit deren Fehlermeldungen
 durchzulesen.
 
-![Imgur](https://imgur.com/XCoO2oy.png)
+[[images/Seed-Test Report 2.png]]
 
 Neben dem „Run Scenario“-Button wurden nun zwei weitere Buttons freigeschaltet, der
 „Pfeil“-Button, welchen Sie verwenden können, um das Testergebnis-Feld
@@ -107,7 +116,7 @@ Sie haben außerdem die Möglichkeit Test für alle von Ihnen erstellte Szenario
 auszuführen. Hierfür können Sie den „Run Story“-Button verwenden. Der Ablauf der
 Tests erfolgt exakt so wie der Test eines einzelnen Szenarios. Sie können nun in
 der Anzeige der Testergebnisse unter „Feature“ eine Auflistung aller getesteter
-Szenarios finden und diese auf mögliche Fehlermeldungen untersuchen. Auch diese
+Szenarios mit ihren jeweiligen Screenshots finden und diese auf mögliche Fehlermeldungen untersuchen. Auch diese
 Ergebnisse können Sie unter Verwendung des „Download“-Buttons herunterladen.
 
 Advanced
@@ -119,14 +128,15 @@ verwenden können.
 -  Background:
 
     -  Den Background können Sie verwenden, um alle Aktionen festzulegen, die
-        vor dem Test der gesamten Story oder eines Szenarios durchgeführt werden
-        sollen. Er wird vor der Durchführung der einzelnen Given/When/Then-Steps
-        ausgeführt und kann szenarioübergreifend verwendet werden. Er ermöglicht
-        also eine Festlegung von Given-Steps, die für alle Szenarios gelten.
+       vor dem Test der gesamten Story oder eines Szenarios durchgeführt werden
+       sollen. Zudem ist es auch hier möglich Step-Blocks zu erstellen und einzusetzen.
+       Der Background wird vor der Durchführung der einzelnen Given/When/Then-Steps
+       ausgeführt und kann szenarioübergreifend verwendet werden. Er ermöglicht
+       also eine Festlegung von Given-Steps, die für alle Szenarios gelten.
 
     -  Beispiel:
 
-       ![Imgur](https://imgur.com/r7lawbp.png)
+       [[images/Background.png]]
 
 -  Examples:
 
@@ -141,7 +151,17 @@ verwenden können.
 
     -  Beispiel:
 
-       ![Imgur](https://imgur.com/zhhz0Z8.png)
+       [[images/Advanced.png]]
+
+-  Actionbar:
+    - Die Actionbar ermöglicht Schritte zu selektieren, deaktivieren, in die Zwischenablage zu kopieren und als Block zusammenzufassen.
+       Für die Speicherung der Schritte zu einem Block öffnet sich eine Maske, bei der Sie den Block benennen können.
+       Dieser ist dann für alle, die dem jeweiligen Projekt zugeordnet sind, sichtbar und verwendbar. 
+       Anschließend können Sie den Block oder die Schritte in der Zwischenablage beliebig bei anderen Storys einsetzen.
+
+   -  Beispiel:
+
+      [[images/Block.png]]
 
 Nützliche Links
 ===============
