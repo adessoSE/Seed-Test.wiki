@@ -16,7 +16,7 @@ Repository/Projekt aus der erscheinenden Liste auswählen.
 
 [[images/Login_Project.png]]
 
-Sie können ebenfalls jederzeit die Projektauswahl auf der oberen linken Leiste nochmals unter „Projects“ ändern.
+Sie können ebenfalls jederzeit die Projektauswahl auf der oberen linken Navigationsleiste nochmals unter „Projects“ ändern.
 
 [[images/Projects.png]]
 
@@ -129,7 +129,7 @@ verwenden können.
 
     -  Den Background können Sie verwenden, um alle Aktionen festzulegen, die
        vor dem Test der gesamten Story oder eines Szenarios durchgeführt werden
-       sollen. Zudem ist es auch hier möglich Step-Blocks zu erstellen und einzusetzen.
+       sollen.
        Der Background wird vor der Durchführung der einzelnen Given/When/Then-Steps
        ausgeführt und kann szenarioübergreifend verwendet werden. Er ermöglicht
        also eine Festlegung von Given-Steps, die für alle Szenarios gelten.
@@ -156,12 +156,15 @@ verwenden können.
 -  Actionbar:
     - Die Actionbar ermöglicht Schritte zu selektieren, deaktivieren, in die Zwischenablage zu kopieren und als Block zusammenzufassen.
        Für die Speicherung der Schritte zu einem Block öffnet sich eine Maske, bei der Sie den Block benennen können.
-       Dieser ist dann für alle, die dem jeweiligen Projekt zugeordnet sind, sichtbar und verwendbar. 
-       Anschließend können Sie den Block oder die Schritte in der Zwischenablage beliebig bei anderen Storys einsetzen.
 
    -  Beispiel:
 
-      [[images/Block.png]]
+      [[images/Block.PNG]]
+
+       Dieser ist dann für alle, die dem jeweiligen Projekt zugeordnet sind, sichtbar und verwendbar. 
+       Anschließend können Sie den Block oder die Schritte in der Zwischenablage beliebig bei anderen Storys einsetzen.
+
+      [[images/Add Saved Block.PNG]]
 
 Nützliche Links
 ===============
